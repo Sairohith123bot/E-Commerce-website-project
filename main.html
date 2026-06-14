@@ -1,0 +1,46 @@
+<!-- templates/main.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sports Items Store</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        .container {
+            margin-top: 80px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        .buttons {
+            margin-top: 30px;
+        }
+        .buttons a {
+            text-decoration: none;
+            padding: 12px 25px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 6px;
+            margin: 10px;
+        }
+        .buttons a:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to the Sports Items Store ⚽ 🏀🏏 </h1><br>
+        <p>Your one-stop shop for all sports gear and equipment</p><br><br>
+        <div class="buttons">
+            <a href="/signup">Sign Up</a>
+            <a href="/login">Log In</a>
+        </div>
+    </div>
+</body>
+</html>

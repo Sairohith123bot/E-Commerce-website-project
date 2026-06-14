@@ -1,0 +1,32 @@
+<!-- templates/cart.html -->
+<!DOCTYPE html>
+<html>
+<head><title>Your Cart</title></head>
+<body><center><br>
+    <h2>Your Cart</h2><br>
+    {% if cart_items %}
+        <table border="1">
+            <tr>
+                <th>Item</th><th>Price</th><th>Qty</th><th>Subtotal</th>
+            </tr>
+            {% for item in cart_items %}
+            <tr>
+                <td>{{ item.name }}</td>
+                <td>{{ item.price }}</td>
+                <td>{{ item.quantity }}</td>
+                <td>{{ item.subtotal }}</td>
+            </tr>
+            {% endfor %}
+        </table><br>
+        <p><strong>Total: ₹{{ total }}</strong></p><br>
+        <form method="post" action="/payment">
+            <label>Delivery Address:</label><br>
+            <textarea name="address" required></textarea><br><br><br>
+            <button type="submit">Place Order</button>
+        </form>
+    {% else %}
+        <p>Your cart is empty.</p>
+    {% endif %}<br><br>
+    <a href="/sports_items">Back to Items</a>
+<body>
+<html>

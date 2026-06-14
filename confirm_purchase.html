@@ -1,0 +1,19 @@
+<!-- templates/confirm_purchase.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Confirm Purchase</title>
+</head>
+<body>
+    <h2>Confirm Your Purchase</h2>
+    <p><strong>Item:</strong> {{ item[1] }}</p>
+    <p><strong>Price:</strong> ₹{{ item[2] }}</p>
+    <p><strong>Delivery Address:</strong> {{ address }}</p>
+
+    <form action="/payment" method="post">
+        <button type="submit">Proceed to Payment</button>
+    </form>
+    <br>
+    <a href="/sports_items">Back to Items</a>
+</body>
+</html>

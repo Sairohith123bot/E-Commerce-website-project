@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Available Sports Items</title>
+</head>
+<body><center>
+    <h2>Sports Items</h2><br>
+    <table border="1">
+        <tr>
+            <th>Item</th>
+            <th>Price (₹)</th>
+            <th>Quantity</th>
+            <th>Action</th>
+        </tr>
+        {% for item in items %}
+        <tr>
+            <td>{{ item[1] }}</td>
+            <td>{{ item[2] }}</td>
+            <td>
+                <form method="post" action="/add_to_cart/{{ item[0] }}">
+                    <input type="number" name="quantity" value="1" min="1" required>
+            </td>
+            <td>
+                    <button type="submit">Add to Cart</button>
+                </form>
+            </td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br><br>
+    <p><a href="/cart">🛒 View Cart</a></p><br>
+    <p><a href="/customer_dashboard">Back to Dashboard</a></p>
+</body>
+</html>

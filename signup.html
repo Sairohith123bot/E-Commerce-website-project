@@ -1,0 +1,32 @@
+<!-- templates/signup.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Signup - Sports Store</title>
+</head>
+<body><center><br>
+    <h2>Signup</h2><br><br>
+    <form method="post">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" name="phone" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label>Role:</label><br>
+        <select name="role">
+            <option value="customer">Customer</option>
+            <option value="admin">Admin</option>
+        </select><br><br><br>
+
+        <button type="submit">Signup</button>
+    </form><br>
+    <p>Already have an account? <a href="/login">Login here</a></p>
+<body>
+<html>
